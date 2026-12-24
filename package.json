@@ -20,12 +20,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^5.0.6",
-    "astro": "^6.3.3",
-    "astro-expressive-code": "^0.41.7"
+    "@astrojs/mdx": "^8.2.0",
+    "astro": "^7.5.2",
+    "astro-expressive-code": "^0.44.4"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
+    "@astrojs/check": "^0.9.12",
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.8.0",
     "typescript": "^5.9.3"
