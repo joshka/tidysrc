@@ -183,7 +183,7 @@ checkInternalLinks();
 
 const preview = spawn(
   'pnpm',
-  ['exec', 'astro', 'preview', '--host', host, '--port', String(port)],
+  ['exec', 'astro', 'preview', '--host', host, '--port', String(port), '--ignore-lock'],
   { stdio: 'ignore' },
 );
 
