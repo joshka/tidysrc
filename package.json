@@ -25,9 +25,9 @@
     "astro-expressive-code": "^0.44.4"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.60.0",
-    "@types/node": "^25.8.0",
-    "typescript": "^5.9.3"
+    "@astrojs/check": "0.9.12",
+    "@playwright/test": "1.66.0",
+    "@types/node": "25.9.13",
+    "typescript": "5.9.3"
   }
 }
